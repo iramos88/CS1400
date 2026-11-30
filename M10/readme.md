@@ -1,6 +1,7 @@
 #Isaac Ramos
 ¿Qué hace el bloque try/except ValueError? ¿Qué pasaría si el usuario escribe “veinte” y quitamos ese bloque?
-
+try: Intenta convertir la entrada de texto que escribe el usuario (por ejemplo, su edad) a un número entero usando int().
+except ValueError: Si el usuario escribe algo que no se puede convertir a entero (como letras o palabras), Python captura la excepción ValueError en lugar de detener el programa y ejecuta un manejo alternativo, asigna un valor por defecto como el 0.
 
 Diccionarios y funciones (los refranes)
 4. ¿Por qué guardamos los refranes en un diccionario y no en una lista? ¿Qué ventaja tiene que el refrán sea la clave y el significado el valor?
