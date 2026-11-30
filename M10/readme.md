@@ -4,14 +4,17 @@ try: Intenta convertir la entrada de texto que escribe el usuario (por ejemplo, 
 except ValueError: Si el usuario escribe algo que no se puede convertir a entero (como letras o palabras), Python captura la excepción ValueError en lugar de detener el programa y ejecuta un manejo alternativo, asigna un valor por defecto como el 0.
 
 Diccionarios y funciones (los refranes)
+
 4. ¿Por qué guardamos los refranes en un diccionario y no en una lista? ¿Qué ventaja tiene que el refrán sea la clave y el significado el valor?
 Nos permite buscar el significado de forma instantanea y directa usando el texto del refran, sin tener que recorrer toda la coelccion uno por uno 
 como ocurriria en una lista.
+
 5. ¿Para qué sirven las funciones decir_refran() y decir_refran_especifico()? ¿En qué se diferencian?
 Muestra un refrán sin que el usuario tenga que indicar cuál quiere.
 Busca y muestra un refrán concreto que el usuario o el programa solicita explícitamente.
+
 6. Si quisieras agregar un refrán de tu propia abuela, ¿qué línea tendrías que modificar? ¿Hay que cambiar algo más?
-Se debe modificar la línea o bloque donde se define el diccionario de refranes (refranes = { ... }) y añadir una nueva pareja
+Se debe modificar la línea o bloque donde se define el diccionario de refranes (refranes = { ... }) y añadir una nueva pareja.
 
 Decisiones (if / elif / else)
 7. En el programa, ¿qué refrán recibe una persona de 18 años? ¿Y una de 17? Explica por qué.
