@@ -63,5 +63,6 @@ Split()convierte el refran (str) en una lista de palabras separadas por espacios
 join()une nuevamente las palabras de cada mitad en una cadena de texto.
 
 14. ¿Para qué sirve el bloque if __name__ == "__main__": al final del archivo?
+El bloque if name main es una parte principal en la ejecucion del programa, y esto hace que solo se ejecute cuando se corre el archivo directamente como programa principal.
 
 15. Pregunta abierta: si tuvieras que agregar una cuarta parte al programa, ¿qué agregarías y qué conceptos nuevos necesitarías usar?
