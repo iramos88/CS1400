@@ -66,3 +66,4 @@ join()une nuevamente las palabras de cada mitad en una cadena de texto.
 El bloque if name main es una parte principal en la ejecucion del programa, y esto hace que solo se ejecute cuando se corre el archivo directamente como programa principal.
 
 15. Pregunta abierta: si tuvieras que agregar una cuarta parte al programa, ¿qué agregarías y qué conceptos nuevos necesitarías usar?
+Agregaria una opcion de dar la opcion al usuario final de que pueda agragar su propio refran de esa manera pueda acumularse nuevos refranes.
