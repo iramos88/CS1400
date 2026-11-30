@@ -96,32 +96,34 @@ for _ in range(1):  # Repite 4 veces para completar el cuadrado
 
 # ------------------------------------------
 # Paso EXTRA (opcional)
-# ------------------------------------------ aqui.....
-# ¿Puedes agregar un triángulo? y un rectangulo? Dibuja una casita.
+# ------------------------------------------
+# Dibujar una casita: rectángulo y triángulo
+# ------------------------------------------
 
-for _ in range(lados):
-    tortuga.forward(tamaño)
-    tortuga.left(angulo)
-
-tortuga.end_fill()
-
-for _ in range(2): 
+# Cuerpo rectangular de la casa
+tortuga.penup()
+tortuga.goto(-50, -100)
+tortuga.setheading(0)
+tortuga.pendown()
+tortuga.color("black", "wheat")
+tortuga.begin_fill()
+for _ in range(2):
     tortuga.forward(100)
     tortuga.left(90)
-    tortuga.penup()
-    tortuga.goto(-150, 0)
-    tortuga.pendown()
-# mover(-150, 0)
-#dibujar_figura(lados=3, tamaño=80,
-   # mover(-150, 0)
-#dibujar_figura(lados=3, tamaño=80,
-#color_borde="darkgreen", color_relleno="lightgreen")
-# Pista:
-# - Un triángulo tiene 3 lados.
-# - Un giro completo es 360 grados.
-# - ¿Cuánto debe girar en cada esquina?
-#def dibujar_figura(lados, tamaño, color_borde, color_relleno):
-# 
+    tortuga.forward(100)
+    tortuga.left(90)
+tortuga.end_fill()
+
+# Techo triangular
+tortuga.penup()
+tortuga.goto(-50, 0)
+tortuga.pendown()
+tortuga.color("black", "firebrick")
+tortuga.begin_fill()
+tortuga.goto(0, 60)
+tortuga.goto(50, 0)
+tortuga.goto(-50, 0)
+tortuga.end_fill()
 
 # Mantiene la ventana abierta hasta que hagas clic en ella
 pantalla.exitonclick()
