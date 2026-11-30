@@ -39,6 +39,9 @@ REFRANES = {
 
     "Agua que no has de beber, dejala correr.":
         "Si algo no te conviene o no te toca, no te metas.",
+
+    "El que madruga, Dios le ayuda.":
+        "Si te esfuerzas y trabajas duro, tendras exito.", 
 }
 
 

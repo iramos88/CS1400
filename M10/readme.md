@@ -11,6 +11,7 @@ como ocurriria en una lista.
 Muestra un refrán sin que el usuario tenga que indicar cuál quiere.
 Busca y muestra un refrán concreto que el usuario o el programa solicita explícitamente.
 6. Si quisieras agregar un refrán de tu propia abuela, ¿qué línea tendrías que modificar? ¿Hay que cambiar algo más?
+Se debe modificar la línea o bloque donde se define el diccionario de refranes (refranes = { ... }) y añadir una nueva pareja
 
 Decisiones (if / elif / else)
 7. En el programa, ¿qué refrán recibe una persona de 18 años? ¿Y una de 17? Explica por qué.
