@@ -57,6 +57,10 @@ Si hacemos esto se Evita que el programa se congele, Si el servidor externo tard
 
 Juego y reflexión general (Parte 3)
 13. En el juego “Completa el refrán”, ¿cómo divide el programa el refrán en dos mitades? ¿Qué hacen split(), join() y //?
+El programa separa el refran en palabras, calcula el indice central como numero entero y vuelve a unir cada mitad en texto.
+Split()convierte el refran (str) en una lista de palabras separadas por espacios.
+// hace una division entera(por ejemplo len (palabras)// 2)
+join()une nuevamente las palabras de cada mitad en una cadena de texto.
 
 14. ¿Para qué sirve el bloque if __name__ == "__main__": al final del archivo?
 
