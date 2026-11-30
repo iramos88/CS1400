@@ -23,6 +23,9 @@ Un adulto recibe el refran de "Uno pone y Dios dispone".
 Los mas jovenes reciben el refran de("Haz el bien y no mires a quien.")
 
 8. ¿Qué pasaría si cambiáramos el orden y pusiéramos primero if edad >= 18 y después elif edad >= 60? ¿Alguien recibiría alguna vez el refrán de “Agua que no has de beber”?
+Si alguien tiene 18 años o más, incluyendo a una persona de 60, o 70 años), la primera condición (edad >= 18) ya se cumple como verdadera (True).
+Entonces Python ejecutara ese primer bloque "Uno pone y Dios dispone.
+Por ende no se llegara a evaluar el elif edad >= 60:
 
 API y JSON (Parte 2)
 9. ¿Qué convierte json.loads() y en qué se transforma? ¿Y json.dumps(), qué hace en dirección contraria?
