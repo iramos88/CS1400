@@ -53,6 +53,7 @@ Página rota en el servidor (HTTPError): La conexión con el servidor se estable
 JSONDecodeError: Este error ocurre cuando el servidor sí responde correctamente (por ejemplo, con un código 200 OK o una página web HTML de error genérica), pero el contenido recibido no tiene el formato JSON válido que tu código intenta leer con json.loads()
 
 12. ¿Por qué es buena idea usar timeout=10 al hacer la petición?
+Si hacemos esto se Evita que el programa se congele, Si el servidor externo tarda demasiado en responder, está saturado o caído, el programa no se queda esperando indefinidamente.
 
 Juego y reflexión general (Parte 3)
 13. En el juego “Completa el refrán”, ¿cómo divide el programa el refrán en dos mitades? ¿Qué hacen split(), join() y //?
