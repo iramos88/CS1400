@@ -34,4 +34,4 @@ else:
      print("El número no es positivo.")
 
 # TODO Reto: Modifica la variable 'num' para que sea ingresado por el usuario usando la función input().
-# Recuerda convertir el valor ingresado a entero usando int().
+# Recuerda convertir el valor ingresado a entero usando int(). num = int(input("Ingrese un número: "))
