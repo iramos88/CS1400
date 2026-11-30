@@ -1,8 +1,9 @@
 import ast
+import os
 
 def test_cuadrado_script():
-    # Fix 1: Target the correct file name from your project folder
-    with open("1cuadrado.py", "r", encoding="utf-8") as f:
+    student_file = os.path.join(os.path.dirname(__file__), "1cuadrado.py")
+    with open(student_file, "r", encoding="utf-8") as f:
         student_code = f.read()
 
     tree = ast.parse(student_code)
