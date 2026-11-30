@@ -47,17 +47,17 @@ def dibujar_triangulo(t, longitud, angulo, color_relleno="orange"):
     # --------------------------------------------------------------
     
     # 1. Convertimos la mitad del ángulo a radianes para usar trigonometría
-    
-    
+    mitad_angulo_radianes = math.radians(angulo / 2)
+
     # TODO 2: Calcula la longitud de la base del triángulo isósceles.
     # FÓRMULA: base = 2 * longitud * sin(angulo / 2)
-    
-    
+    base = 2 * longitud * math.sin(mitad_angulo_radianes)
+
     # TODO 3: Calcula el ángulo de giro exterior para la tortuga en las esquinas.
     # Pista: La suma de ángulos internos de un triángulo es 180°.
     # El ángulo en la base es: (180 - angulo) / 2.
     # El giro exterior es: 180 - ángulo_base  =>  90 + (angulo / 2)
-    
+    angulo_giro_base = 90 + (angulo / 2)
 
     # --------------------------------------------------------------
     # Paso B: Dibujo del Triángulo Isósceles
@@ -74,7 +74,10 @@ def dibujar_triangulo(t, longitud, angulo, color_relleno="orange"):
     # 6. Gira 180° para quedar orientado en dirección opuesta
     
     t.forward(longitud)
-    # tu codigo faltante aqui
+    t.left(angulo_giro_base)
+    t.forward(base)
+    t.left(angulo_giro_base)
+    t.forward(longitud)
     t.left(180)  # Reorientar hacia afuera para la siguiente porción
     
     t.end_fill()
