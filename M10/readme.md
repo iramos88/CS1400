@@ -18,6 +18,9 @@ Se debe modificar la línea o bloque donde se define el diccionario de refranes 
 
 Decisiones (if / elif / else)
 7. En el programa, ¿qué refrán recibe una persona de 18 años? ¿Y una de 17? Explica por qué.
+Un adulto recibe el refran de "Uno pone y Dios dispone".
+        decir_refran_especifico("Uno pone y Dios dispone
+Los mas jovenes reciben el refran de("Haz el bien y no mires a quien.")
 
 8. ¿Qué pasaría si cambiáramos el orden y pusiéramos primero if edad >= 18 y después elif edad >= 60? ¿Alguien recibiría alguna vez el refrán de “Agua que no has de beber”?
 
