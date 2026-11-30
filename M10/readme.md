@@ -33,7 +33,15 @@ json.loads() convierte una cadena de texto (o bytes) con formato JSON y la trans
 json.dumps() hace lo contrario, toma un objeto de Python y lo transforma en una cadena de texto (str) con formato JSON.
 
 10. Para obtener la ciudad del usuario, escribimos datos['address']['city']. ¿Por qué necesitamos dos pares de corchetes?
-
+Se necesitan dos pares de corchetes porque la estructura es un diccionario anidado (un diccionario dentro de otro diccionario).
+por ejemplo.
+datos = {
+    "name": "Isaac",
+    "address": {          # <-- Primer nivel: datos['address']
+        "city": "Peru", # <-- Segundo nivel: ['city']
+        "zip": "0051"
+    }
+}
 
 11. Hay tres tipos de error en esa parte (HTTPError, URLError y JSONDecodeError). ¿Cuál ocurriría si no tienes internet? ¿Y si el servidor responde con una página rota?
 
