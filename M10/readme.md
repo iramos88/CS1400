@@ -8,7 +8,8 @@ Diccionarios y funciones (los refranes)
 Nos permite buscar el significado de forma instantanea y directa usando el texto del refran, sin tener que recorrer toda la coelccion uno por uno 
 como ocurriria en una lista.
 5. ¿Para qué sirven las funciones decir_refran() y decir_refran_especifico()? ¿En qué se diferencian?
-
+Muestra un refrán sin que el usuario tenga que indicar cuál quiere.
+Busca y muestra un refrán concreto que el usuario o el programa solicita explícitamente.
 6. Si quisieras agregar un refrán de tu propia abuela, ¿qué línea tendrías que modificar? ¿Hay que cambiar algo más?
 
 Decisiones (if / elif / else)
