@@ -19,7 +19,7 @@ import turtle
 # ==================================================================
 pantalla = turtle.Screen()
 pantalla.setup(width=900, height=500)
-pantalla.bgcolor("lightcyan")
+pantalla.bgcolor("lightblue")
 pantalla.title("El Poder de las Funciones: Tarta de Triángulos")
 
 t = turtle.Turtle()

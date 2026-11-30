@@ -105,7 +105,7 @@ tortuga.penup()
 tortuga.goto(-50, -100)
 tortuga.setheading(0)
 tortuga.pendown()
-tortuga.color("black", "wheat")
+tortuga.color("blue", "wheat")
 tortuga.begin_fill()
 for _ in range(2):
     tortuga.forward(100)
