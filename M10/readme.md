@@ -44,6 +44,13 @@ datos = {
 }
 
 11. Hay tres tipos de error en esa parte (HTTPError, URLError y JSONDecodeError). ¿Cuál ocurriría si no tienes internet? ¿Y si el servidor responde con una página rota?
+Si no tenemos internet ocurriría URLError, y si el servidor responde con una página rota ocurriría HTTPError (o JSONDecodeError si devuelve HTML en lugar de datos JSON).
+
+Sin conexión a internet (URLError): Tu programa ni siquiera logra salir de tu equipo o resolver la dirección DNS para contactar al servidor
+
+Página rota en el servidor (HTTPError): La conexión con el servidor se establece con éxito, pero este responde con un código de estado de error HTTP (como un 404 Not Found si la ruta no existe, o un 500 Internal Server Error si falló el servidor).
+
+JSONDecodeError: Este error ocurre cuando el servidor sí responde correctamente (por ejemplo, con un código 200 OK o una página web HTML de error genérica), pero el contenido recibido no tiene el formato JSON válido que tu código intenta leer con json.loads()
 
 12. ¿Por qué es buena idea usar timeout=10 al hacer la petición?
 
