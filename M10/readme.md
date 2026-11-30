@@ -38,7 +38,7 @@ por ejemplo.
 datos = {
     "name": "Isaac",
     "address": {          # <-- Primer nivel: datos['address']
-        "city": "Peru", # <-- Segundo nivel: ['city']
+        "city": "Lima-Peru", # <-- Segundo nivel: ['city']
         "zip": "0051"
     }
 }
