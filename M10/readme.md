@@ -29,8 +29,11 @@ Por ende no se llegara a evaluar el elif edad >= 60:
 
 API y JSON (Parte 2)
 9. ¿Qué convierte json.loads() y en qué se transforma? ¿Y json.dumps(), qué hace en dirección contraria?
+json.loads() convierte una cadena de texto (o bytes) con formato JSON y la transforma en un objeto nativo de Python (deserialización).
+json.dumps() hace lo contrario, toma un objeto de Python y lo transforma en una cadena de texto (str) con formato JSON.
 
 10. Para obtener la ciudad del usuario, escribimos datos['address']['city']. ¿Por qué necesitamos dos pares de corchetes?
+
 
 11. Hay tres tipos de error en esa parte (HTTPError, URLError y JSONDecodeError). ¿Cuál ocurriría si no tienes internet? ¿Y si el servidor responde con una página rota?
 
