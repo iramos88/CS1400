@@ -33,7 +33,7 @@ class Digipit:
         self.salud -= 5
         print(f"{self.nombre} ha pasado un tiempo y ahora tiene {self.edad} años.")     
 
-     def verificar_estado(self) -> None:
+    def verificar_estado(self) -> None:
         if self.hambre <= 0:
             self.vivo = False
             print("Tu DigiPet ha muerto de hambre.")
@@ -51,3 +51,35 @@ class Digipit:
             f"Salud: {self.salud}"
         )
      
+def main() -> None:
+    nombre = input("¿Cómo se llama tu DigiPet? ").strip()
+    if not nombre:
+        nombre = "DigiPet"
+
+    mascota = DigiPet(nombre)
+
+    while mascota.vivo:
+        mascota.mostrar_estado()
+        print("\n1. Jugar\n2. Alimentar\n3. Pasear\n4. Salir")
+        opcion = input("Elige una opción: ").strip()
+
+        if opcion == "1":
+            mascota.jugar()
+        elif opcion == "2":
+            mascota.alimentar()
+        elif opcion == "3":
+            mascota.pasear()
+        elif opcion == "4":
+            print("¡Gracias por cuidar a tu DigiPet!")
+            break
+        else:
+            print("Opción no válida.")
+            continue
+
+        mascota.pasar_tiempo()
+        mascota.verificar_estado()
+
+
+if __name__ == "__main__":
+    main()
+
