@@ -1,0 +1,75 @@
+Seudocodigo digipit
+Pseudocódigo
+En esta sección clase digipet el bloque actúa como constructor
+CLASE DigiPet:
+    INICIAR(nombre):
+        nombre = nombre
+        felicidad = 100
+        hambre = 100
+        salud = 100
+        edad = 0
+        vivo = verdadero
+jugar():
+        felicidad = felicidad + 15
+        hambre = hambre - 5
+        Print la mascota jugo y se encuentra feliz.
+alimentar():
+        hambre = hambre + 20
+        salud = salud + 5
+       Print, la mascota comió todo.
+pasear():
+        salud = salud + 15
+        felicidad = felicidad + 10
+        hambre = hambre - 10
+        MOSTRAR que la mascota salió a pasear
+
+
+
+pasar_tiempo():
+        edad = edad + 1
+        felicidad = felicidad - 5
+        hambre = hambre - 7
+        salud = salud - 4
+        limitar felicidad, hambre y salud a un máximo de 120
+    verificar_estado():
+        SI hambre <= 0:
+            vivo = falso
+            MOSTRAR "Tu DigiPet ha muerto de hambre."
+        SINO SI salud <= 0:
+            vivo = falso
+            MOSTRAR "Tu DigiPet ha muerto por enfermedad."
+        SINO SI felicidad <= 0:
+            vivo = falso
+            MOSTRAR "Tu DigiPet ha muerto de soledad/tristeza."
+    mostrar_estado():
+        MOSTRAR nombre, edad, felicidad, comida (hambre) y salud
+
+FUNCIÓN principal():
+    Pedir nombre de la mascota
+    SI nombre está vacío:
+        nombre = "DigiPet"
+    Crear mascota = DigiPet(nombre)
+    Mientras mascota.vivo SEA verdadero:
+        Llamar mascota.mostrar_estado()
+        MOSTRAR menú: 1. Jugar, 2. Alimentar, 3. Pasear, 4. Salir
+
+
+        LEER opcion
+        SI opcion == "1":
+            LLAMAR mascota.jugar()
+        SINO SI opcion == "2":
+            LLAMAR mascota.alimentar()
+        SINO SI opcion == "3":
+            LLAMAR mascota.pasear()
+        SINO SI opcion == "4":
+            MOSTRAR "¡Gracias por cuidar a tu DigiPet!"
+            ROMPER ciclo
+        SINO:
+            MOSTRAR "Opción no válida."
+            CONTINUAR al siguiente turno
+        LLAMAR mascota.pasar_tiempo()
+        LLAMAR mascota.verificar_estado()
+SI este archivo es el programa principal:
+    LLAMAR principal()
+
+FIN
