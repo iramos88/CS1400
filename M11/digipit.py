@@ -50,13 +50,13 @@ class Digipit:
             f"Felicidad: {self.felicidad} | Comida: {self.hambre} | "
             f"Salud: {self.salud}"
         )
-     
+
 def main() -> None:
     nombre = input("¿Cómo se llama tu DigiPet? ").strip()
     if not nombre:
         nombre = "DigiPet"
 
-    mascota = DigiPet(nombre)
+    mascota = Digipit(nombre)
 
     while mascota.vivo:
         mascota.mostrar_estado()
